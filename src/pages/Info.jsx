@@ -5,8 +5,8 @@ function Info() {
 
   return (
     <div>
-      <p>Status: {character.status}</p>
-      <p>Species: {character.species}</p>
+      <p className="text-2xl">Status: {character.status}</p>
+      <p className="text-2xl">Species: {character.species}</p>
     </div>
   );
 }

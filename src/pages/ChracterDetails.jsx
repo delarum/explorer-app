@@ -15,13 +15,12 @@ function CharacterDetails() {
 
   return (
     <div>
-      <h2>{character.name}</h2>
-      <img src={character.image} alt={character.name} />
+      <h2 className="text-3xl bold">{character.name}</h2>
 
-      {/* Tabs */}
+      <img src={character.image} alt={character.name} className="w-60 rounded-lg mt-4"/>
       <div className="flex gap-4 mt-4">
-        <Link to="info">Info</Link>
-        <Link to="episodes">Episodes</Link>
+        <Link to="info" className="text-2xl text-shadow-emerald-500">Info</Link>
+        <Link to="episodes" className="text-2xl text-teal-700">Episodes</Link>
       </div>
 
       <Outlet context={{ character }} />

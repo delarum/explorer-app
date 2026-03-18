@@ -11,11 +11,9 @@ function Episodes() {
     const fetchEpisodes = async () => {
       try {
         setLoading(true);
-        
-        // Extract episode IDs from URLs (e.g., "https://rickandmortyapi.com/api/episode/1" -> "1")
+    
         const episodeIds = character.episode.map(url => url.split('/').pop());
         
-        // Fetch all episodes in one request (API supports multiple IDs)
         const response = await fetch(
           `https://rickandmortyapi.com/api/episode/${episodeIds.join(',')}`
         );
@@ -23,7 +21,7 @@ function Episodes() {
         if (!response.ok) throw new Error('Failed to fetch episodes');
         
         const data = await response.json();
-        // Handle both single episode (object) and multiple episodes (array) responses
+    
         setEpisodes(Array.isArray(data) ? data : [data]);
       } catch (err) {
         setError(err.message);
