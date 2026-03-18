@@ -21,3 +21,5 @@ The **Character Explorer Dashboard** is a React application built with Vite that
   https://rickandmortyapi.com/api/character
 
 ---
+## Screenshot
+![alt text](public/image.png)
